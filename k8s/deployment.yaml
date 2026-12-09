@@ -1,24 +1,24 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: pabloguanoluisa1/mi-segunda-imagen-pablo
+  name: mi-segunda-imagen-pablo
   namespace: vm-alumno-11
 spec:
   replicas: 5
   selector:
     matchLabels:
-      app: pabloguanoluisa1/mi-segunda-imagen-pablo
+      app: mi-segunda-imagen-pablo
   template:
     metadata:
       labels:
-        app: pabloguanoluisa1/mi-segunda-imagen-pablo
+        app: mi-segunda-imagen-pablo
     spec:
       containers:
-        - name: pabloguanoluisa1/mi-segunda-imagen-pablo
+        - name: mi-segunda-imagen-pablo
           image: pabloguanoluisa1/mi-segunda-imagen-pablo:47019817085
           envFrom:
             - configMapRef:
-                name: pabloguanoluisa1/mi-segunda-imagen-pablo-config
+                name: mi-segunda-imagen-pablo-config
           resources:
             requests:
               cpu: "500m"
