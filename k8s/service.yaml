@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mi-segunda-imagen-pablo
+  namespace: vm-alumno-11
+spec:
+  type: ClusterIP
+  selector:
+    app: mi-segunda-imagen-pablo
+  ports:
+    - port: 8000
+      targetPort: 8000
+      protocol: TCP
