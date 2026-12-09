@@ -2,7 +2,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: mi-segunda-imagen-pablo
-  namespace: vm-alumno-11
+  namespace: psguanoluisa-dev
 spec:
   scaleTargetRef:
     apiVersion: apps/v1
